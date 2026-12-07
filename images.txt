@@ -1,2 +1,3 @@
-lmsysorg/sglang:qwen4
+lmsysorg/sglang:qwen4-amd64
+
 
